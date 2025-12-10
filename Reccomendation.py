@@ -2,9 +2,9 @@ import streamlit as st
 import joblib
 import requests
 
-df=joblib.load('dataset/df.pkl')
-vectors=joblib.load('dataset/vectors.pkl')
-model=joblib.load('dataset/model.pkl')
+df=joblib.load('df.pkl')
+vectors=joblib.load('vectors.pkl')
+model=joblib.load('model.pkl')
 
 
 st.title("Movie Reccomendation System")
@@ -28,5 +28,6 @@ if st.button("Reccomend"):
             if purl!='N/A' or purl=='' or purl==None:
                 st.image(purl)
             else:
-                st.image('dataset/default_poster.jpg')
+                st.image('default_poster.jpg')
+
         i+=1
